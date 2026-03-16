@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.png
+*.h5
+*.keras
+.venv/
+venv/
+.env
